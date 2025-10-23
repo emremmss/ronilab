@@ -93,7 +93,7 @@ Site URL'niz: `https://kullaniciadi.github.io/ronilab/`
 ## 👤 Admin Paneli Giriş Bilgileri
 
 **E-posta**: `admin@ronilab.com`  
-**Şifre**: `ronilab2025`
+**Şifre**: `***`
 
 ⚠️ **ÖNEMLİ**: Production'da mutlaka şifreyi değiştirin!
 
