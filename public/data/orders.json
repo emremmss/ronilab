@@ -1,0 +1,426 @@
+{
+  "orders": [
+    {
+      "id": "order_12345",
+      "orderNumber": "#12345",
+      "customerName": "Ahmet Yılmaz",
+      "email": "ahmet.yilmaz@email.com",
+      "phone": "+90 555 123 4567",
+      "company": "",
+      "address": {
+        "city": "İstanbul",
+        "district": "Kadıköy",
+        "fullAddress": "Caferağa Mahallesi, Moda Caddesi No: 45 D: 8",
+        "postalCode": "34710"
+      },
+      "items": [
+        {
+          "productId": "prod_001",
+          "productName": "Modern Geometrik Vazo",
+          "quantity": 2,
+          "unitPrice": 145,
+          "total": 290
+        }
+      ],
+      "deliveryOption": "standard",
+      "deliveryFee": 0,
+      "subtotal": 290,
+      "tax": 58,
+      "totalAmount": 348,
+      "status": "completed",
+      "orderDate": "2025-09-28T10:30:00Z",
+      "estimatedDelivery": "2025-10-05",
+      "customerNotes": "Lütfen paket içine fatura koymayın.",
+      "uploadedFile": null,
+      "adminNotes": "Müşteri memnun kaldı, tekrar sipariş verebilir."
+    },
+    {
+      "id": "order_12346",
+      "orderNumber": "#12346",
+      "customerName": "Zeynep Demir",
+      "email": "zeynep.demir@email.com",
+      "phone": "+90 532 987 6543",
+      "company": "Demir Mimarlık",
+      "address": {
+        "city": "Ankara",
+        "district": "Çankaya",
+        "fullAddress": "Kızılay Mahallesi, Atatürk Bulvarı No: 123 K: 5",
+        "postalCode": "06420"
+      },
+      "items": [
+        {
+          "productId": "prod_015",
+          "productName": "Minyatür Mimari Model",
+          "quantity": 1,
+          "unitPrice": 450,
+          "total": 450
+        }
+      ],
+      "deliveryOption": "express",
+      "deliveryFee": 100,
+      "subtotal": 450,
+      "tax": 110,
+      "totalAmount": 660,
+      "status": "in-progress",
+      "orderDate": "2025-10-02T14:15:00Z",
+      "estimatedDelivery": "2025-10-03",
+      "customerNotes": "Acil sunum var, lütfen zamanında teslim edin.",
+      "uploadedFile": "mimari_proje_v3.stl",
+      "adminNotes": "Baskı devam ediyor, %60 tamamlandı."
+    },
+    {
+      "id": "order_12347",
+      "orderNumber": "#12347",
+      "customerName": "Mehmet Kaya",
+      "email": "m.kaya@email.com",
+      "phone": "+90 505 111 2233",
+      "company": "",
+      "address": {
+        "city": "İzmir",
+        "district": "Konak",
+        "fullAddress": "Alsancak Mahallesi, Kıbrıs Şehitleri Caddesi No: 78 D: 12",
+        "postalCode": "35220"
+      },
+      "items": [
+        {
+          "productId": "prod_002",
+          "productName": "iPhone 14 Pro Özel Kılıf",
+          "quantity": 1,
+          "unitPrice": 89,
+          "total": 89
+        },
+        {
+          "productId": "prod_007",
+          "productName": "Kablo Düzenleyici Set",
+          "quantity": 1,
+          "unitPrice": 55,
+          "total": 55
+        }
+      ],
+      "deliveryOption": "standard",
+      "deliveryFee": 0,
+      "subtotal": 144,
+      "tax": 29,
+      "totalAmount": 173,
+      "status": "pending",
+      "orderDate": "2025-10-04T09:20:00Z",
+      "estimatedDelivery": "2025-10-11",
+      "customerNotes": "",
+      "uploadedFile": null,
+      "adminNotes": ""
+    },
+    {
+      "id": "order_12348",
+      "orderNumber": "#12348",
+      "customerName": "Ayşe Özkan",
+      "email": "ayse.ozkan@email.com",
+      "phone": "+90 543 555 8899",
+      "company": "",
+      "address": {
+        "city": "Bursa",
+        "district": "Osmangazi",
+        "fullAddress": "Heykel Mahallesi, Atatürk Caddesi No: 234 D: 3",
+        "postalCode": "16010"
+      },
+      "items": [
+        {
+          "productId": "prod_006",
+          "productName": "Minimal Saksı Seti (3'lü)",
+          "quantity": 1,
+          "unitPrice": 165,
+          "total": 165
+        }
+      ],
+      "deliveryOption": "fast",
+      "deliveryFee": 50,
+      "subtotal": 165,
+      "tax": 43,
+      "totalAmount": 258,
+      "status": "pending",
+      "orderDate": "2025-10-03T16:45:00Z",
+      "estimatedDelivery": "2025-10-06",
+      "customerNotes": "Hediye paketi olarak gönderebilir misiniz?",
+      "uploadedFile": null,
+      "adminNotes": ""
+    },
+    {
+      "id": "order_12349",
+      "orderNumber": "#12349",
+      "customerName": "Can Arslan",
+      "email": "can.arslan@email.com",
+      "phone": "+90 533 222 4455",
+      "company": "TechCorp A.Ş.",
+      "address": {
+        "city": "İstanbul",
+        "district": "Şişli",
+        "fullAddress": "Mecidiyeköy Mahallesi, Büyükdere Caddesi No: 100 K: 15",
+        "postalCode": "34394"
+      },
+      "items": [
+        {
+          "productId": "prod_012",
+          "productName": "Kulaklık Standı RGB",
+          "quantity": 3,
+          "unitPrice": 185,
+          "total": 555
+        }
+      ],
+      "deliveryOption": "standard",
+      "deliveryFee": 0,
+      "subtotal": 555,
+      "tax": 111,
+      "totalAmount": 666,
+      "status": "in-progress",
+      "orderDate": "2025-09-30T11:00:00Z",
+      "estimatedDelivery": "2025-10-07",
+      "customerNotes": "Ofis için toplu sipariş, fatura kesebilir misiniz?",
+      "uploadedFile": null,
+      "adminNotes": "Fatura kesildi ve mail gönderildi."
+    },
+    {
+      "id": "order_12350",
+      "orderNumber": "#12350",
+      "customerName": "Elif Yıldız",
+      "email": "elif.yildiz@email.com",
+      "phone": "+90 544 777 9988",
+      "company": "",
+      "address": {
+        "city": "Antalya",
+        "district": "Muratpaşa",
+        "fullAddress": "Lara Mahallesi, Sahil Caddesi No: 56 D: 4",
+        "postalCode": "07100"
+      },
+      "items": [
+        {
+          "productId": "prod_010",
+          "productName": "Özel Tasarım Anahtarlık",
+          "quantity": 5,
+          "unitPrice": 35,
+          "total": 175
+        }
+      ],
+      "deliveryOption": "standard",
+      "deliveryFee": 0,
+      "subtotal": 175,
+      "tax": 35,
+      "totalAmount": 210,
+      "status": "completed",
+      "orderDate": "2025-09-20T13:30:00Z",
+      "estimatedDelivery": "2025-09-27",
+      "customerNotes": "Her anahtarlığa farklı isimler yazılacak: Ahmet, Mehmet, Ayşe, Fatma, Ali",
+      "uploadedFile": null,
+      "adminNotes": "Tüm isimler doğru şekilde basıldı ve gönderildi."
+    },
+    {
+      "id": "order_12351",
+      "orderNumber": "#12351",
+      "customerName": "Murat Şahin",
+      "email": "murat.sahin@email.com",
+      "phone": "+90 535 333 6677",
+      "company": "",
+      "address": {
+        "city": "Eskişehir",
+        "district": "Odunpazarı",
+        "fullAddress": "Hoşnudiye Mahallesi, Cumhuriyet Caddesi No: 45 D: 2",
+        "postalCode": "26010"
+      },
+      "items": [
+        {
+          "productId": "prod_005",
+          "productName": "Prototip Ürün Baskısı",
+          "quantity": 1,
+          "unitPrice": 250,
+          "total": 250
+        }
+      ],
+      "deliveryOption": "fast",
+      "deliveryFee": 50,
+      "subtotal": 250,
+      "tax": 60,
+      "totalAmount": 360,
+      "status": "pending",
+      "orderDate": "2025-10-05T08:00:00Z",
+      "estimatedDelivery": "2025-10-08",
+      "customerNotes": "STL dosyasını yükledim, lütfen kontrol edin.",
+      "uploadedFile": "prototip_tasarim.stl",
+      "adminNotes": ""
+    },
+    {
+      "id": "order_12352",
+      "orderNumber": "#12352",
+      "customerName": "Selin Aydın",
+      "email": "selin.aydin@email.com",
+      "phone": "+90 542 888 1122",
+      "company": "",
+      "address": {
+        "city": "İstanbul",
+        "district": "Beşiktaş",
+        "fullAddress": "Bebek Mahallesi, Cevdetpaşa Caddesi No: 89 D: 6",
+        "postalCode": "34342"
+      },
+      "items": [
+        {
+          "productId": "prod_003",
+          "productName": "Mekanik Kalp Puzzle",
+          "quantity": 1,
+          "unitPrice": 195,
+          "total": 195
+        }
+      ],
+      "deliveryOption": "express",
+      "deliveryFee": 100,
+      "subtotal": 195,
+      "tax": 59,
+      "totalAmount": 354,
+      "status": "cancelled",
+      "orderDate": "2025-09-25T15:20:00Z",
+      "estimatedDelivery": "2025-09-26",
+      "customerNotes": "Hediye olarak alıyorum, özel paket yapar mısınız?",
+      "uploadedFile": null,
+      "adminNotes": "Müşteri sipariş iptal talebinde bulundu, ödeme iade edildi."
+    },
+    {
+      "id": "order_12353",
+      "orderNumber": "#12353",
+      "customerName": "Burak Erdoğan",
+      "email": "burak.erdogan@email.com",
+      "phone": "+90 536 444 7788",
+      "company": "Design Studio",
+      "address": {
+        "city": "İzmir",
+        "district": "Bornova",
+        "fullAddress": "Erzene Mahallesi, Ankara Caddesi No: 156 K: 3",
+        "postalCode": "35040"
+      },
+      "items": [
+        {
+          "productId": "prod_011",
+          "productName": "Duvar Saati - Minimalist",
+          "quantity": 2,
+          "unitPrice": 215,
+          "total": 430
+        }
+      ],
+      "deliveryOption": "standard",
+      "deliveryFee": 0,
+      "subtotal": 430,
+      "tax": 86,
+      "totalAmount": 516,
+      "status": "completed",
+      "orderDate": "2025-09-18T10:15:00Z",
+      "estimatedDelivery": "2025-09-25",
+      "customerNotes": "Ofis için alıyorum.",
+      "uploadedFile": null,
+      "adminNotes": "Sorunsuz teslimat."
+    },
+    {
+      "id": "order_12354",
+      "orderNumber": "#12354",
+      "customerName": "Deniz Kılıç",
+      "email": "deniz.kilic@email.com",
+      "phone": "+90 537 999 3344",
+      "company": "",
+      "address": {
+        "city": "Trabzon",
+        "district": "Ortahisar",
+        "fullAddress": "Çarşı Mahallesi, Uzun Sokak No: 23 D: 1",
+        "postalCode": "61030"
+      },
+      "items": [
+        {
+          "productId": "prod_009",
+          "productName": "Telefon Standı - Katlanabilir",
+          "quantity": 1,
+          "unitPrice": 68,
+          "total": 68
+        },
+        {
+          "productId": "prod_004",
+          "productName": "Ergonomik Mouse Stand",
+          "quantity": 1,
+          "unitPrice": 75,
+          "total": 75
+        }
+      ],
+      "deliveryOption": "standard",
+      "deliveryFee": 0,
+      "subtotal": 143,
+      "tax": 29,
+      "totalAmount": 172,
+      "status": "in-progress",
+      "orderDate": "2025-10-01T12:40:00Z",
+      "estimatedDelivery": "2025-10-08",
+      "customerNotes": "",
+      "uploadedFile": null,
+      "adminNotes": "Kargo hazırlanıyor."
+    },
+    {
+      "id": "order_12355",
+      "orderNumber": "#12355",
+      "customerName": "Gamze Toprak",
+      "email": "gamze.toprak@email.com",
+      "phone": "+90 541 666 5544",
+      "company": "",
+      "address": {
+        "city": "Adana",
+        "district": "Seyhan",
+        "fullAddress": "Kurtuluş Mahallesi, İnönü Caddesi No: 67 D: 5",
+        "postalCode": "01120"
+      },
+      "items": [
+        {
+          "productId": "prod_013",
+          "productName": "Succulent Terrarium",
+          "quantity": 3,
+          "unitPrice": 135,
+          "total": 405
+        }
+      ],
+      "deliveryOption": "fast",
+      "deliveryFee": 50,
+      "subtotal": 405,
+      "tax": 91,
+      "totalAmount": 546,
+      "status": "pending",
+      "orderDate": "2025-10-04T14:30:00Z",
+      "estimatedDelivery": "2025-10-07",
+      "customerNotes": "Arkadaşlarıma hediye edeceğim.",
+      "uploadedFile": null,
+      "adminNotes": ""
+    },
+    {
+      "id": "order_12356",
+      "orderNumber": "#12356",
+      "customerName": "Cem Yılmaz",
+      "email": "cem.yilmaz@email.com",
+      "phone": "+90 538 111 2233",
+      "company": "Yılmaz Ltd.",
+      "address": {
+        "city": "Kocaeli",
+        "district": "İzmit",
+        "fullAddress": "Yenişehir Mahallesi, Körfez Caddesi No: 234 K: 8",
+        "postalCode": "41050"
+      },
+      "items": [
+        {
+          "productId": "prod_014",
+          "productName": "Bisiklet Telefon Tutucu",
+          "quantity": 10,
+          "unitPrice": 95,
+          "total": 950
+        }
+      ],
+      "deliveryOption": "standard",
+      "deliveryFee": 0,
+      "subtotal": 950,
+      "tax": 190,
+      "totalAmount": 1140,
+      "status": "completed",
+      "orderDate": "2025-09-15T09:00:00Z",
+      "estimatedDelivery": "2025-09-22",
+      "customerNotes": "Toplu sipariş, fatura kesilsin lütfen.",
+      "uploadedFile": null,
+      "adminNotes": "Kurumsal müşteri, öncelikli işleme alındı."
+    }
+  ]
+}

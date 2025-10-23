@@ -1,0 +1,386 @@
+{
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "Modern Geometrik Vazo",
+      "category": "dekoratif",
+      "description": "Çağdaş tasarımlı, geometrik desenli dekoratif vazo. Evinize modern bir dokunuş katın.",
+      "detailedDescription": "PLA filament ile üretilen bu modern vazo, benzersiz geometrik deseni ile dikkat çekiyor. Su geçirmez kaplama uygulanmıştır. İç mekan bitkileri için idealdir.",
+      "price": 145,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=800",
+        "https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=800",
+        "https://images.unsplash.com/photo-1615887023516-e253d449bbf4?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PLA",
+      "dimensions": "120x120x180mm",
+      "weight": "250g",
+      "stock": "in-stock",
+      "featured": true,
+      "createdAt": "2025-09-15",
+      "specifications": {
+        "layerHeight": "0.2mm",
+        "infill": "20%",
+        "printTime": "8 saat",
+        "color": "Mat Beyaz"
+      }
+    },
+    {
+      "id": "prod_002",
+      "name": "iPhone 14 Pro Özel Kılıf",
+      "category": "aksesuar",
+      "description": "Tam uyumlu, darbelere dayanıklı özel tasarım iPhone kılıfı.",
+      "detailedDescription": "TPU filament ile üretilmiş esnek ve dayanıklı kılıf. Tüm buton ve kamera açıklıkları hassas kesilmiştir. Kablosuz şarj ile uyumludur.",
+      "price": 89,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=800",
+        "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=800"
+      ],
+      "technology": "FDM",
+      "material": "TPU",
+      "dimensions": "75x150x10mm",
+      "weight": "35g",
+      "stock": "in-stock",
+      "featured": true,
+      "createdAt": "2025-09-20",
+      "specifications": {
+        "layerHeight": "0.15mm",
+        "infill": "15%",
+        "printTime": "3 saat",
+        "color": "Siyah"
+      }
+    },
+    {
+      "id": "prod_003",
+      "name": "Mekanik Kalp Puzzle",
+      "category": "dekoratif",
+      "description": "Birleştirilebilir parçalardan oluşan dekoratif mekanik kalp modeli.",
+      "detailedDescription": "Her parça ayrı ayrı basılmış ve montajlanabilir. Masa üstü dekoratif obje olarak harika bir tercih. STEAM eğitimi için de kullanılabilir.",
+      "price": 195,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1603481588273-2f908a9a7a1b?w=800",
+        "https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PLA",
+      "dimensions": "100x90x90mm",
+      "weight": "180g",
+      "stock": "in-stock",
+      "featured": false,
+      "createdAt": "2025-08-10",
+      "specifications": {
+        "layerHeight": "0.15mm",
+        "infill": "25%",
+        "printTime": "12 saat",
+        "color": "Kırmızı/Gri"
+      }
+    },
+    {
+      "id": "prod_004",
+      "name": "Ergonomik Mouse Stand",
+      "category": "fonksiyonel",
+      "description": "Bilek ağrılarını önleyen ergonomik mouse desteği.",
+      "detailedDescription": "Uzun süreli bilgisayar kullanımında bilek sağlığınızı korur. Kaymaz taban ile sabitlenmiştir. Tüm mouse modelleri ile uyumludur.",
+      "price": 75,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PETG",
+      "dimensions": "120x80x25mm",
+      "weight": "95g",
+      "stock": "in-stock",
+      "featured": false,
+      "createdAt": "2025-09-01",
+      "specifications": {
+        "layerHeight": "0.2mm",
+        "infill": "30%",
+        "printTime": "4 saat",
+        "color": "Siyah"
+      }
+    },
+    {
+      "id": "prod_005",
+      "name": "Prototip Ürün Baskısı",
+      "category": "prototip",
+      "description": "Fikrinizi gerçeğe dönüştürün. Profesyonel prototip üretimi hizmeti.",
+      "detailedDescription": "STL dosyanızı yükleyin, biz size prototipinizi üretelim. Fonksiyonel testler için ideal. Ölçek ve malzeme seçenekleri mevcuttur.",
+      "price": 250,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800",
+        "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800"
+      ],
+      "technology": "FDM",
+      "material": "ABS",
+      "dimensions": "Değişken",
+      "weight": "Değişken",
+      "stock": "custom-order",
+      "featured": true,
+      "createdAt": "2025-09-25",
+      "specifications": {
+        "layerHeight": "0.15mm",
+        "infill": "Özelleştirilebilir",
+        "printTime": "Değişken",
+        "color": "Özelleştirilebilir"
+      }
+    },
+    {
+      "id": "prod_006",
+      "name": "Minimal Saksı Seti (3'lü)",
+      "category": "dekoratif",
+      "description": "Küçük bitkilere özel minimalist tasarım saksı seti.",
+      "detailedDescription": "3 farklı boyutta, modern ve minimal tasarımlı saksı seti. Drenaj delikleri mevcuttur. Sukulentler ve kaktüsler için idealdir.",
+      "price": 165,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PLA",
+      "dimensions": "60-80-100mm (çaplar)",
+      "weight": "320g (set)",
+      "stock": "in-stock",
+      "featured": false,
+      "createdAt": "2025-08-20",
+      "specifications": {
+        "layerHeight": "0.2mm",
+        "infill": "20%",
+        "printTime": "10 saat",
+        "color": "Terracotta"
+      }
+    },
+    {
+      "id": "prod_007",
+      "name": "Kablo Düzenleyici Set",
+      "category": "fonksiyonel",
+      "description": "Masa üstü kablo karmaşasına son! Pratik düzenleyici set.",
+      "detailedDescription": "5 parçalı kablo düzenleyici seti. Çift taraflı bantlı, çıkarılabilir. Farklı kablo kalınlıkları için uygun.",
+      "price": 55,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1625948515291-69613efd103f?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PLA",
+      "dimensions": "50x30x20mm (her bir parça)",
+      "weight": "120g (set)",
+      "stock": "in-stock",
+      "featured": false,
+      "createdAt": "2025-09-10",
+      "specifications": {
+        "layerHeight": "0.2mm",
+        "infill": "25%",
+        "printTime": "5 saat",
+        "color": "Beyaz"
+      }
+    },
+    {
+      "id": "prod_008",
+      "name": "Detaylı Figür Baskısı",
+      "category": "dekoratif",
+      "description": "Reçine baskı teknolojisi ile ultra detaylı figür üretimi.",
+      "detailedDescription": "SLA teknolojisi ile 0.025mm katman kalınlığında hassas baskı. Boyama öncesi yüzey işlemi yapılmış. Koleksiyonculara özel.",
+      "price": 320,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1601814933824-fd0b574dd592?w=800",
+        "https://images.unsplash.com/photo-1588421357574-87938a86fa28?w=800"
+      ],
+      "technology": "SLA",
+      "material": "Reçine",
+      "dimensions": "150x80x180mm",
+      "weight": "145g",
+      "stock": "out-of-stock",
+      "featured": true,
+      "createdAt": "2025-09-05",
+      "specifications": {
+        "layerHeight": "0.025mm",
+        "cure": "UV kürleme",
+        "printTime": "18 saat",
+        "color": "Gri (primer)"
+      }
+    },
+    {
+      "id": "prod_009",
+      "name": "Telefon Standı - Katlanabilir",
+      "category": "fonksiyonel",
+      "description": "Taşınabilir, ayarlanabilir açılı telefon standı.",
+      "detailedDescription": "Katlanabilir tasarım sayesinde kolay taşınır. 3 farklı açı seçeneği. Tüm telefon modelleri ile uyumlu. Tablet desteği de sağlar.",
+      "price": 68,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PETG",
+      "dimensions": "100x70x10mm (katlanmış)",
+      "weight": "85g",
+      "stock": "in-stock",
+      "featured": false,
+      "createdAt": "2025-08-25",
+      "specifications": {
+        "layerHeight": "0.2mm",
+        "infill": "30%",
+        "printTime": "4 saat",
+        "color": "Antrasit"
+      }
+    },
+    {
+      "id": "prod_010",
+      "name": "Özel Tasarım Anahtarlık",
+      "category": "aksesuar",
+      "description": "İsim veya logo ile kişiselleştirilebilir anahtarlık.",
+      "detailedDescription": "İsminizi, logonuzu veya özel mesajınızı ekletin. Dayanıklı PETG malzemeden üretilir. Hediye için ideal.",
+      "price": 35,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PETG",
+      "dimensions": "50x30x5mm",
+      "weight": "15g",
+      "stock": "custom-order",
+      "featured": false,
+      "createdAt": "2025-09-12",
+      "specifications": {
+        "layerHeight": "0.15mm",
+        "infill": "100%",
+        "printTime": "1 saat",
+        "color": "Özelleştirilebilir"
+      }
+    },
+    {
+      "id": "prod_011",
+      "name": "Duvar Saati - Minimalist",
+      "category": "dekoratif",
+      "description": "Sessiz mekanizmalı, modern tasarım duvar saati.",
+      "detailedDescription": "Skandinav tarzı minimalist tasarım. Sessiz quartz mekanizma dahildir. AA pil ile çalışır (dahil değil). Kolay montaj.",
+      "price": 215,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PLA",
+      "dimensions": "300x300x40mm",
+      "weight": "420g",
+      "stock": "in-stock",
+      "featured": false,
+      "createdAt": "2025-08-15",
+      "specifications": {
+        "layerHeight": "0.2mm",
+        "infill": "20%",
+        "printTime": "16 saat",
+        "color": "Mat Siyah"
+      }
+    },
+    {
+      "id": "prod_012",
+      "name": "Kulaklık Standı RGB",
+      "category": "fonksiyonel",
+      "description": "RGB LED'li, modern kulaklık tutucu stand.",
+      "detailedDescription": "USB ile çalışan RGB LED aydınlatmalı kulaklık standı. Gaming setup'lar için ideal. Ağır kulaklıkları destekler. Kablo yönetim sistemi dahil.",
+      "price": 185,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1545127398-14699f92334b?w=800"
+      ],
+      "technology": "FDM",
+      "material": "ABS",
+      "dimensions": "120x100x250mm",
+      "weight": "310g",
+      "stock": "in-stock",
+      "featured": true,
+      "createdAt": "2025-09-18",
+      "specifications": {
+        "layerHeight": "0.2mm",
+        "infill": "35%",
+        "printTime": "14 saat",
+        "color": "Siyah (RGB LED)"
+      }
+    },
+    {
+      "id": "prod_013",
+      "name": "Succulent Terrarium",
+      "category": "dekoratif",
+      "description": "Geometrik tasarım, havada asılı terrarium.",
+      "detailedDescription": "İçerisine sukkulent bitkiler yerleştirebileceğiniz asılabilir terrarium. Temizlemesi kolay cam benzeri şeffaf bölüm dahil. Dekoratif ip ile birlikte gelir.",
+      "price": 135,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PLA",
+      "dimensions": "100x100x120mm",
+      "weight": "165g",
+      "stock": "in-stock",
+      "featured": false,
+      "createdAt": "2025-08-30",
+      "specifications": {
+        "layerHeight": "0.2mm",
+        "infill": "20%",
+        "printTime": "9 saat",
+        "color": "Altın Sarısı"
+      }
+    },
+    {
+      "id": "prod_014",
+      "name": "Bisiklet Telefon Tutucu",
+      "category": "fonksiyonel",
+      "description": "Tüm bisiklet gidonlarına uyumlu, güvenli telefon tutucu.",
+      "detailedDescription": "Dayanıklı PETG malzemeden üretilmiş, sağlam kilitlenme mekanizması. Su geçirmez kılıf için boşluk mevcuttur. Kolay montaj ve demontaj.",
+      "price": 95,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1571333250630-f0230c320b6d?w=800"
+      ],
+      "technology": "FDM",
+      "material": "PETG",
+      "dimensions": "90x150x40mm",
+      "weight": "125g",
+      "stock": "in-stock",
+      "featured": false,
+      "createdAt": "2025-09-08",
+      "specifications": {
+        "layerHeight": "0.25mm",
+        "infill": "40%",
+        "printTime": "6 saat",
+        "color": "Siyah"
+      }
+    },
+    {
+      "id": "prod_015",
+      "name": "Minyatür Mimari Model",
+      "category": "prototip",
+      "description": "Ultra detaylı mimari maket üretimi. Mimarlar ve öğrenciler için.",
+      "detailedDescription": "SLA teknolojisi ile mimari projelerinizin hassas maketlerini üretiyoruz. CAD dosyanızı yükleyin, profesyonel maketinizi teslim alalım.",
+      "price": 450,
+      "currency": "TRY",
+      "images": [
+        "https://images.unsplash.com/photo-1503387837-b154d5074bd2?w=800",
+        "https://images.unsplash.com/photo-1486718448742-163732cd1544?w=800"
+      ],
+      "technology": "SLA",
+      "material": "Reçine",
+      "dimensions": "Özelleştirilebilir",
+      "weight": "Değişken",
+      "stock": "custom-order",
+      "featured": true,
+      "createdAt": "2025-09-22",
+      "specifications": {
+        "layerHeight": "0.025mm",
+        "cure": "UV kürleme",
+        "printTime": "Değişken",
+        "color": "Beyaz/Gri"
+      }
+    }
+  ]
+}
